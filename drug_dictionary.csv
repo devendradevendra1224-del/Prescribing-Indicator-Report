@@ -1,0 +1,63 @@
+name,generic_name,written_as,antibiotic,on_formulary,aliases,note
+paracetamol,paracetamol,generic,N,Y,acetaminophen,
+ibuprofen,ibuprofen,generic,N,Y,,
+cetirizine,cetirizine,generic,N,Y,cetrizine,
+levocetirizine,levocetirizine,generic,N,Y,,
+pantoprazole,pantoprazole,generic,N,Y,,
+famotidine,famotidine,generic,N,Y,,
+ondansetron,ondansetron,generic,N,Y,,
+albendazole,albendazole,generic,N,Y,,
+montelukast,montelukast,generic,N,Y,,
+chlorpheniramine,chlorpheniramine,generic,N,Y,,
+domperidone,domperidone,generic,N,Y,,
+oral rehydration salts,oral rehydration salts,generic,N,Y,ors,
+zinc sulfate,zinc sulfate,generic,N,Y,zinc;zinc sulphate,
+ferrous sulfate + folic acid,ferrous sulfate + folic acid,generic,N,Y,ifa;iron + folic acid,
+calcium carbonate + vitamin d3,calcium carbonate + vitamin d3,generic,N,Y,calcium + vitamin d3,
+salbutamol,salbutamol,generic,N,Y,,
+diclofenac,diclofenac,generic,N,Y,,
+povidone-iodine,povidone-iodine,generic,N,Y,povidone iodine,
+clotrimazole,clotrimazole,generic,N,Y,,
+calamine,calamine,generic,N,Y,,
+dicyclomine,dicyclomine,generic,N,Y,,
+vitamin b complex,vitamin b complex,generic,N,Y,,
+amoxicillin,amoxicillin,generic,Y,Y,amoxycillin,
+amoxicillin + clavulanic acid,amoxicillin + clavulanic acid,generic,Y,Y,,
+azithromycin,azithromycin,generic,Y,Y,,
+cefixime,cefixime,generic,Y,Y,,
+doxycycline,doxycycline,generic,Y,Y,,
+metronidazole,metronidazole,generic,Y,Y,,
+cotrimoxazole,cotrimoxazole,generic,Y,Y,sulfamethoxazole + trimethoprim,
+nitrofurantoin,nitrofurantoin,generic,Y,Y,,
+ceftriaxone,ceftriaxone,generic,Y,Y,,
+dexamethasone,dexamethasone,generic,N,Y,,
+methylcobalamin,methylcobalamin,generic,N,N,,
+aceclofenac + paracetamol + serratiopeptidase,aceclofenac + paracetamol + serratiopeptidase,generic,N,N,,
+levocetirizine + montelukast,levocetirizine + montelukast,generic,N,N,,
+multivitamin,multivitamin,generic,N,N,,
+methylcobalamin + alpha lipoic acid,methylcobalamin + alpha lipoic acid,generic,N,N,,
+cefpodoxime,cefpodoxime,generic,Y,N,,
+ofloxacin + ornidazole,ofloxacin + ornidazole,generic,Y,N,,
+tapyrol,paracetamol,trade,N,Y,,invented trade name for this kit
+brufovan,ibuprofen,trade,N,Y,,invented trade name for this kit
+cetrovane,cetirizine,trade,N,Y,,invented trade name for this kit
+levoquell,levocetirizine,trade,N,Y,,invented trade name for this kit
+pantorix,pantoprazole,trade,N,Y,,invented trade name for this kit
+famidor,famotidine,trade,N,Y,,invented trade name for this kit
+ondavex,ondansetron,trade,N,Y,,invented trade name for this kit
+albazor,albendazole,trade,N,Y,,invented trade name for this kit
+montavel,montelukast,trade,N,Y,,invented trade name for this kit
+diclovar,diclofenac,trade,N,Y,,invented trade name for this kit
+moxivane,amoxicillin,trade,Y,Y,,invented trade name for this kit
+duomoxiq,amoxicillin + clavulanic acid,trade,Y,Y,,invented trade name for this kit
+azitrovel,azithromycin,trade,Y,Y,,invented trade name for this kit
+cefzarin,cefixime,trade,Y,Y,,invented trade name for this kit
+doxivane,doxycycline,trade,Y,Y,,invented trade name for this kit
+nidazor,metronidazole,trade,Y,Y,,invented trade name for this kit
+trimozel,cotrimoxazole,trade,Y,Y,,invented trade name for this kit
+triaxovel,ceftriaxone,trade,Y,Y,,invented trade name for this kit
+cobaquell,methylcobalamin,trade,N,N,,invented trade name for this kit
+serravane-ap,aceclofenac + paracetamol + serratiopeptidase,trade,N,N,,invented trade name for this kit
+montavel-l,levocetirizine + montelukast,trade,N,N,,invented trade name for this kit
+vitaroz,multivitamin,trade,N,N,,invented trade name for this kit
+ornoflax,ofloxacin + ornidazole,trade,Y,N,,invented trade name for this kit
